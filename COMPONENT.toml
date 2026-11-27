@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-flet"
+version = "0.1.0"
+category = "platform"
+description = "Flet Python Flutter UI framework integration for SigmaOS"
