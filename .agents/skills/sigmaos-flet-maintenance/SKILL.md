@@ -1,6 +1,6 @@
 ---
 name: sigmaos-flet-maintenance
-description: Maintain SigmaOS-flet (system): Flet Python Flutter UI framework integration for SigmaOS
+description: "Maintain SigmaOS-flet (system): Flet Python Flutter UI framework integration for SigmaOS"
 ---
 
 # SigmaOS-flet Maintenance & Parity Skill
