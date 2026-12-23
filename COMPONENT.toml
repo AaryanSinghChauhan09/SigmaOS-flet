@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-flet"
 version = "0.1.0"
-category = "platform"
+category = "GUI Frameworks"
 description = "Flet Python Flutter UI framework integration for SigmaOS"
 language = "rust"
 license = "GPL-3.0-or-later"
